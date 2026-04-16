@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Slap Fight</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="game">
+
+  <div class="player" id="player">
+    <h2>You</h2>
+    <div class="hp-bar"><div id="playerHP"></div></div>
+  </div>
+
+  <div class="center">
+    <h1>Slap Fight</h1>
+    <div id="status">Connecting...</div>
+
+    <div id="controls">
+      <button onclick="sendMove('light')">👋 Light</button>
+      <button onclick="sendMove('heavy')">💥 Heavy</button>
+      <button onclick="sendMove('block')">🛡 Block</button>
+    </div>
+  </div>
+
+  <div class="player" id="enemy">
+    <h2>Opponent</h2>
+    <div class="hp-bar"><div id="enemyHP"></div></div>
+  </div>
+
+</div>
+
+<script src="https://cdn.socket.io/4.7.2/socket.io.min.js"></script>
+<script src="game.js"></script>
+</body>
+</html>
